@@ -1,0 +1,8 @@
+{
+  "name": "allykeys",
+  "type": "module",
+  "version": "1.5.0",
+  "author": "AllyKeys contributors",
+  "description": "A per-game shortcut overlay for ROG Ally on SteamOS.",
+  "license": "MIT"
+}

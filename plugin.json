@@ -1,0 +1,13 @@
+{
+  "name": "AllyKeys",
+  "author": "AllyKeys contributors",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "utility",
+      "controller"
+    ],
+    "description": "Hold the right ROG button to see the current Steam Input layout on ROG Ally."
+  }
+}
